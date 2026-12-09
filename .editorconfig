@@ -1,0 +1,28 @@
+root = true
+
+charset = utf-8
+indent_style = space
+indent_size = 4
+trim_trailing_whitespace = true
+line_endings = lf
+
+[python]
+line_endings = crlf
+end_of_file_newline = true
+
+[files]
+source_files = *.py
+include = **/*.py, **/mypy.ini, **/setup.py, **/requirements.txt
+exclude = __pycache__, .git, .venv, venv, dist, build, .tox, .idea, .vscode, .pytest_cache
+
+[files.python]
+python_files = *.py
+python_classes = Class
+python_attributes = Attribute
+
+[json]
+indent_style = space
+indent_size = 2
+
+[markdown]
+trim_trailing_whitespace = false

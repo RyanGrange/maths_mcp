@@ -1,0 +1,8 @@
+{
+    "recommendations": [
+        "editorconfig.editorconfig",
+        "esbenp.prettier-vscode",
+        "ms-python.autopep8",
+        "ms-python.python"
+    ]
+}

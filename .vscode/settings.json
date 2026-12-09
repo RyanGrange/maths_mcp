@@ -1,0 +1,7 @@
+{
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "editor.insertSpaces": true, // Spaces won the war over tabs. Don't get me started.
+    "[python]": {
+        "editor.defaultFormatter": "ms-python.autopep8"
+    }
+}
